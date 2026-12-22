@@ -16,6 +16,10 @@ El instalador no está firmado. Si aparece «Windows protegió su PC», comprueb
 
 Desde la versión 1.3.0 las mejoras se instalan solas. Se puede cambiar en Ajustes.
 
+## Desinstalar
+
+En Windows, *Configuración → Aplicaciones → Aplicaciones instaladas → Blitzx IA → Desinstalar*. Puedes conservar o borrar tus datos.
+
 ## Qué hace en tu equipo
 
 - Compila la aplicación en tu PC a partir del código incluido.
