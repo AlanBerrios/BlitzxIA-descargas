@@ -22,7 +22,7 @@ En Windows, *Configuración → Aplicaciones → Aplicaciones instaladas → Bli
 
 ## Qué hace en tu equipo
 
-- Compila la aplicación en tu PC a partir del código incluido.
+- Es un solo programa: no necesita Python ni descarga otros componentes.
 - Usa los programas oficiales de cada proveedor para iniciar sesión. No ve ni guarda tus contraseñas.
 - Tus cuotas, historiales y ajustes se quedan en tu equipo.
 - Cada actualización se comprueba con el SHA-256 publicado en GitHub. Si la nueva no arranca, vuelve a la anterior.
