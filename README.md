@@ -16,6 +16,13 @@ El instalador no está firmado. Si aparece «Windows protegió su PC», comprueb
 
 Desde la versión 1.3.0 las mejoras se instalan solas. Se puede cambiar en Ajustes.
 
+## En el teléfono (Android)
+
+1. En el teléfono, descarga **[BlitzxIA.apk](https://github.com/AlanBerrios/BlitzxIA-descargas/releases/latest/download/BlitzxIA.apk)** y ábrelo. Android pedirá permiso para instalar desde el navegador y puede sugerir analizar la app.
+2. En el PC abre Blitzx IA → *Ajustes → Teléfono → Vincular* y escanea el código QR con la cámara.
+
+La app se actualiza sola: la primera vez pide permiso para instalar su propia actualización.
+
 ## Desinstalar
 
 En Windows, *Configuración → Aplicaciones → Aplicaciones instaladas → Blitzx IA → Desinstalar*. Puedes conservar o borrar tus datos.
@@ -24,5 +31,5 @@ En Windows, *Configuración → Aplicaciones → Aplicaciones instaladas → Bli
 
 - Es un solo programa: no necesita Python ni descarga otros componentes.
 - Usa los programas oficiales de cada proveedor para iniciar sesión. No ve ni guarda tus contraseñas.
-- Tus cuotas, historiales y ajustes se quedan en tu equipo.
+- Tus cuotas, historiales y ajustes se quedan en tu equipo. Solo si vinculas un teléfono, el PC sube cifrados las cuotas y el historial de tokens a un servidor que no puede leerlos.
 - Cada actualización se comprueba con el SHA-256 publicado en GitHub. Si la nueva no arranca, vuelve a la anterior.
